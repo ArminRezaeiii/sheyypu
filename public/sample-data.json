@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-08-29T10:00:00",
+  "city": "ساری",
+  "province": "مازندران",
+  "count": 3,
+  "listings": [
+    {
+      "title": "آپارتمان ۸۰ متری دو خواب در خیابان فرح‌آباد",
+      "price": "۲٬۵۰۰٬۰۰۰٬۰۰۰ تومان",
+      "location": "ساری، فرح‌آباد",
+      "url": "https://www.sheypoor.com/v/example1",
+      "image": null,
+      "posted_at": "۲ ساعت پیش",
+      "estimated_posted_at": "2026-08-29T08:00:00"
+    },
+    {
+      "title": "زمین مسکونی ۲۰۰ متری با سند تک‌برگ",
+      "price": "توافقی",
+      "location": "ساری، جاده دریا",
+      "url": "https://www.sheypoor.com/v/example2",
+      "image": null,
+      "posted_at": "دیروز",
+      "estimated_posted_at": "2026-08-28T10:00:00"
+    },
+    {
+      "title": "ویلا باغ ۵۰۰ متری نوساز استخردار",
+      "price": "۱۲٬۰۰۰٬۰۰۰٬۰۰۰ تومان",
+      "location": "ساری، کیاسر",
+      "url": "https://www.sheypoor.com/v/example3",
+      "image": null,
+      "posted_at": "۵ ساعت پیش",
+      "estimated_posted_at": "2026-08-29T05:00:00"
+    }
+  ]
+}
